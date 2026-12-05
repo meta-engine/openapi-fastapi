@@ -2,6 +2,12 @@
 
 See the [PyPI releases page](https://pypi.org/project/metaengine-openapi-httpx/#history) for the full version history.
 
+## 1.1.2
+
+- Add `--package-name` for clients embedded in Python packages. Omitting it preserves existing flat imports.
+- Fix circular model imports so recursive Pydantic models can be imported and used without a manual rebuild step.
+- Add `await aclose(service)` from the generated `_http_lifecycle` module. It closes the client created by the service and leaves caller-supplied clients open.
+
 ## 1.1.0
 
 - Generate Python HTTPX clients for HTTP QUERY operations in OpenAPI 3.2 specifications, including JSON request bodies.
